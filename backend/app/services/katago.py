@@ -1024,7 +1024,10 @@ def _generate_user_prompt(
         top_suggestion_winrate = 100 - top_suggestion_winrate
     prompt += f"KataGo's top suggestion for {color} — {top_suggestion}:\n"
     prompt += f"  {color} winrate after {top_suggestion}:    {top_suggestion_winrate:.1f}%\n"
-    prompt += f"  Score lead after {top_suggestion}: {top_suggestion_lead:+.1f} pts\n"
+    prompt += (
+        f"  Score lead after {top_suggestion}: {top_suggestion_lead:+.1f} pts "
+        f"({'Black' if top_suggestion_lead >= 0 else 'White'} ahead)\n"
+    )
 
     suggestion_pv = top_suggestion_info.get("pv", [])
     if suggestion_pv:

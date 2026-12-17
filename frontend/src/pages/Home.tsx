@@ -57,9 +57,8 @@ const FEATURES: { icon: IconName; title: string; body: ReactNode }[] = [
                 >
                     open-source on GitHub
                 </a>
-                . With prompt-caching, a 20-move commentary costs well under a
-                few cents — under $0.10 — and you only pay for your own Claude
-                API key.
+                . Commentary runs on your own Claude API key, and with
+                prompt-caching a 20-move review usually costs it under $0.10.
             </>
         ),
     },
@@ -95,7 +94,7 @@ export default function Home() {
                             <Button size="lg" endIcon="east" onClick={startCta}>
                                 {isAuthenticated
                                     ? "Generate commentary"
-                                    : "Get started — it's free"}
+                                    : "Create a free account"}
                             </Button>
                             <Button
                                 size="lg"
@@ -112,8 +111,8 @@ export default function Home() {
                             </Button>
                         </div>
                         <p className="ks-hero__note">
-                            A 20-comment review typically costs a few cents,
-                            under $0.10.
+                            The account is free. Commentary uses your own Claude
+                            API key, usually under $0.10 per 20-comment review.
                         </p>
                     </div>
                     <div className="ks-hero__demo">
@@ -142,12 +141,7 @@ export default function Home() {
                     </div>
                     <div className="ks-feature-grid">
                         {FEATURES.map(({ icon, title, body }) => (
-                            <Card
-                                key={title}
-                                icon={icon}
-                                title={title}
-                                interactive
-                            >
+                            <Card key={title} icon={icon} title={title}>
                                 <div className="ks-feature__body">{body}</div>
                             </Card>
                         ))}
@@ -168,8 +162,8 @@ export default function Home() {
                         Start analyzing your games today
                     </h2>
                     <p className="ks-section__lead">
-                        A 20-comment review typically costs a few cents, under
-                        $0.10. Upload your first SGF and see the difference.
+                        Create a free account, add your Claude API key, and
+                        upload your first SGF to see the difference.
                     </p>
                     <div style={{ marginTop: "var(--space-2)" }}>
                         <Button size="lg" endIcon="east" onClick={startCta}>

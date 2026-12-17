@@ -399,8 +399,8 @@ export default function Commentary() {
                         </Button>
                     )}
                     <p className="ks-upload__note">
-                        Only .sgf is supported. A 20-move commentary costs less
-                        a few cents, under $0.10, against your own key.
+                        Only .sgf is supported. A 20-move commentary usually
+                        costs under $0.10, billed to your own key.
                     </p>
                 </div>
 
